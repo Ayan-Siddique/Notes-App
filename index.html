@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Note App</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="action-btn">
+        <button class="btn-add"><i class="fa-solid fa-plus"></i></button>
+        <button class="btn-up"><i class="fa-solid fa-arrow-up"></i></button>
+        <button class="btn-down"><i class="fa-solid fa-arrow-down"></i></button>
+      </div>
+
+      <div class="card-container">
+      </div>
+    </div>
+
+    <div class="form-container hidden">
+      <form action="" id="form-box">
+        <h2>Add Note</h2>
+        <input
+          type="text"
+          name="title-inp"
+          placeholder="Enter your note title"
+          id="title-inp"
+        />
+        <small class="error" id="title-error"></small>
+        <textarea
+          placeholder="enter your note here....."
+          name="note-inp"
+          id="note-para"
+        ></textarea>
+        <small class="error" id="note-error"></small>
+        <select name="priority-inp" id="priority-inp">
+          <option value="">Select Priority</option>
+          <option value="Emergency">Emergency</option>
+          <option value="Urgent">Urgent</option>
+          <option value="Important">Important</option>
+          <option value="normal">Normal</option>
+        </select>
+        <small class="error" id="priority-error"></small>
+        <input type="submit" id="save" value="save" />
+        <span id="btn-close">close</span>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
